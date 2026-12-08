@@ -1,0 +1,3 @@
+Neat parameter combinations:
+- Wall height: 1, J = 1.5, K = -0.7 : "Over-the-top" behavior
+- Wall height: 1 + UNDERSIDE, J = 1.5, K = -0.7: True dual-ring/"ring bouncing"

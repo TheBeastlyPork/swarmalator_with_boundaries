@@ -1,0 +1,5 @@
+none_size0_J1_K0.5_N100_T300
+none_size0_J1_K0_N100_T300
+none_size0_J1_K-0.3_N100_T300
+none_size0_J1_K-0.7_N100_T300
+none_size0_J1.5_K-0.7_N100_T300

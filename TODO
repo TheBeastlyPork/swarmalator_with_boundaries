@@ -1,0 +1,28 @@
+Next Steps
+- Signal occlusion: Look into pygame clipline pizzaz
+- Use a controllable variable (duh)
+    - Start with swarm bisection: wall going down the middle, or perhaps a full radius - start subtracting from it!
+- Randomized signal occlusion - Place objects randomly in the environment, measure how close they are to the "natural ring" distance, then plot "swarm connectivity"
+- Research a nice measure of "swarm connectivity for both of these experiments
+---
+- Symmetry Measures
+    - "Ringiness" 
+    - Color distribution: Identify using some kind of symmetry
+    - "How invariant is the swarm?" type question
+- Boundary 1: Moving the wall up and down
+    - Signal-occluding
+    - Run 3 different experiments at 3 different interesting parameter values: (J, K) : (1, -0.3), (1, -0.75), (1, -1)
+- Boundary 2: Put the swarm in a box (ensure all agents)
+
+
+- Consistent simulations:
+    - Start at random positions
+    - Run 3 trials and average over time interval
+    - Document "Base behavior" of the ring always; simple graphs showcasing measures
+
+Paper overview:
+
+1. Discuss swarmalator model
+2. Centroid experiments (5 sampled parameters, 5 sampled sizes)
+3. Ring-splitter experiments (same 5 sampled parameters, 3 sampled heights)
+4. Novelty formations (double cube? boxed in?)
